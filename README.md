@@ -111,4 +111,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/0547-number-of-provinces) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
