@@ -6,7 +6,10 @@ class Solution(object):
         """
         groups = defaultdict(list)
 
-        for n in strs:
-            key = "".join(sorted(n))
-            groups[key].append(n)
-        return groups.values()
+        for s in strs:
+            count = [0] * 26
+            for c in s:
+                count[ord(c) - ord('a')] += 1
+            groups[tuple(count)].append(s)
+
+        return list(groups.values())
