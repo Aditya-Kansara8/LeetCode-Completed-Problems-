@@ -94,10 +94,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/0001-two-sum) |
 | [0997-find-the-town-judge](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/0997-find-the-town-judge) |
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/0001-two-sum) |
 | [0997-find-the-town-judge](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/0997-find-the-town-judge) |
 ## Graph Theory
 |  |
