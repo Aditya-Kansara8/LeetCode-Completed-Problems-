@@ -95,11 +95,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/0217-contains-duplicate) |
 | [0997-find-the-town-judge](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/0997-find-the-town-judge) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/0217-contains-duplicate) |
 | [0997-find-the-town-judge](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/0997-find-the-town-judge) |
 ## Graph Theory
 |  |
@@ -122,4 +124,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1148-article-views-i](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/1148-article-views-i) |
 | [1683-invalid-tweets](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/1757-recyclable-and-low-fat-products) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
