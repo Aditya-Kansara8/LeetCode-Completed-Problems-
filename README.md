@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/0268-missing-number) |
+| [0383-ransom-note](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/0383-ransom-note) |
 | [0997-find-the-town-judge](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/0997-find-the-town-judge) |
 ## Graph Theory
 |  |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/0242-valid-anagram) |
+| [0383-ransom-note](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/0383-ransom-note) |
 ## Math
 |  |
 | ------- |
@@ -155,4 +157,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/0268-missing-number) |
+## Counting
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/Aditya-Kansara8/LeetCode-Completed-Problems-/tree/master/0383-ransom-note) |
 <!---LeetCode Topics End-->
